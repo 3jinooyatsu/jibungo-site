@@ -1,0 +1,47 @@
+/* ジブンゴの規約・ポリシー・サポートのページ（アプリと同じ色と文字） */
+:root {
+  --primary: #1A6FE0;
+  --text: #172033;
+  --subtext: #5A6475;
+  --line: #E3E7ED;
+  --bg: #F7F9FC;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 40px 16px 80px;
+}
+
+header { margin-bottom: 32px; }
+header a.home { color: var(--primary); font-weight: 700; text-decoration: none; }
+
+h1 { font-size: 28px; line-height: 1.4; margin: 8px 0 4px; }
+h2 { font-size: 20px; margin: 40px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+h3 { font-size: 17px; margin: 24px 0 4px; }
+p, li { margin: 8px 0; }
+ul, ol { padding-left: 1.4em; }
+a { color: var(--primary); }
+
+.meta { color: var(--subtext); font-size: 14px; }
+
+table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; background: #fff; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: #EEF3FB; }
+.table-wrap { overflow-x: auto; }
+
+.card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin: 16px 0; }
+
+footer { margin-top: 56px; color: var(--subtext); font-size: 14px; }
+footer a { margin-right: 16px; }
